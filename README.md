@@ -1,1 +1,1 @@
-# FutureThing.github.io
+# FutureThing
